@@ -1,0 +1,4361 @@
+[
+    {
+        "id": "a5d84018b6903d4b",
+        "type": "tab",
+        "label": "dashboard 2.0",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e2cf55f4a7813949",
+        "type": "tab",
+        "label": "Page de qr code et code a barre",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "9d74e83b57f24115",
+        "type": "tab",
+        "label": "ESP32 HTTP LDR",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "b2be6325a0562246",
+        "type": "tab",
+        "label": "Page Assistant IA",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "545752fce67d39ba",
+        "type": "tab",
+        "label": "temps de travail",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "login_tab",
+        "type": "tab",
+        "label": "Login Utilisateur",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "0ddda117fd831794",
+        "type": "group",
+        "z": "545752fce67d39ba",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "function_sql",
+            "mysql_request",
+            "function_convert",
+            "ui_chart_users"
+        ],
+        "x": 394,
+        "y": 479,
+        "w": 1092,
+        "h": 82
+    },
+    {
+        "id": "ff9ca4a74442b3c3",
+        "type": "group",
+        "z": "545752fce67d39ba",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "mysql_temps",
+            "8c07ca020682f13a",
+            "function_temps",
+            "c835145338af18f7",
+            "f165fb0b4aed2bed",
+            "ad8c22c2ef57dde6"
+        ],
+        "x": 394,
+        "y": 179,
+        "w": 872,
+        "h": 182
+    },
+    {
+        "id": "39359bd82f449622",
+        "type": "group",
+        "z": "e2cf55f4a7813949",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "c4ed542e932d344e",
+            "44f70968609827dc",
+            "510e6a7a2d13cb96",
+            "06bbe40eef84c99d",
+            "50df46c47cee86e2",
+            "766bdba9274efc8d",
+            "53b15a9a6cc42838",
+            "d6b04d390eb114b4",
+            "cf7d411be05daa55",
+            "a0f94799b8c2abe3",
+            "310368edebb37353",
+            "889889d73311ee51"
+        ],
+        "x": 204,
+        "y": 1639,
+        "w": 1628,
+        "h": 362
+    },
+    {
+        "id": "a0f94799b8c2abe3",
+        "type": "group",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "a57eafd60dfd7be9",
+            "3bfbe2667d8b4d8a",
+            "1e02acb9e1974fde",
+            "beddb235ab3e4205",
+            "dd2d93f270b6af1b",
+            "4fe1ead8d494905a"
+        ],
+        "x": 934,
+        "y": 1719,
+        "w": 872,
+        "h": 122
+    },
+    {
+        "id": "d7e6e254d7b41c28",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#0eb8c0",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "9d5631d7ce721b6b",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "f923aaf5effdf4fc",
+        "type": "mqtt-broker",
+        "name": "test.mosquitto.org",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "955d5c99dc312b20",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control",
+            "ui-form",
+            "ui-text-input",
+            "ui-number-input",
+            "ui-file-input",
+            "ui-button",
+            "ui-button-group",
+            "ui-dropdown",
+            "ui-radio-group",
+            "ui-slider",
+            "ui-switch",
+            "ui-text",
+            "ui-table",
+            "ui-chart",
+            "ui-gauge",
+            "ui-audio",
+            "ui-markdown",
+            "ui-template"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "icon",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true
+    },
+    {
+        "id": "8e65817798150337",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "2f5418a2ccfe4f3e",
+        "type": "MySQLdatabase",
+        "name": "BDD\"stock_relaux\"",
+        "host": "localhost",
+        "port": "3306",
+        "db": "stock_relaux",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "2680f506fb960fe9",
+        "type": "node-red-contrib-whatsapp-cmb-account",
+        "name": "Rayen whatsapp "
+    },
+    {
+        "id": "d79bb424c5a9aa64",
+        "type": "ui_group",
+        "name": "Stock & Coupe",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "56326227b3d1718e",
+        "type": "ui_group",
+        "name": "Stock & Coupe",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "bfad5c0c92a2ab3b",
+        "type": "ui_group",
+        "name": "Monitoring",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "07a98a1676754f9f",
+        "type": "ui_group",
+        "name": "Monitoring",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "155c0a2b56be737d",
+        "type": "ui_tab",
+        "name": "Interface",
+        "icon": "dashboard ",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "1db83de33d108000",
+        "type": "ui_group",
+        "name": "elements",
+        "tab": "155c0a2b56be737d",
+        "order": 1,
+        "disp": false,
+        "width": 30,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f0a5e639cec89fe0",
+        "type": "ui_tab",
+        "name": "Consommation d'énergie",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "f25b70bfadb6eb89",
+        "type": "ui_tab",
+        "name": "Temps de travail",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ddbc70c12be45fd6",
+        "type": "ui_tab",
+        "name": "Consommation d'énergie",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "1802047c80adb821",
+        "type": "ui_tab",
+        "name": "Temps de travail",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9521f7def339c03f",
+        "type": "ui_group",
+        "name": "Table des machines",
+        "tab": "f0a5e639cec89fe0",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "62c7808efe7ddaa9",
+        "type": "ui_group",
+        "name": "liste des employeurs",
+        "tab": "f25b70bfadb6eb89",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "a27f230d08e4341c",
+        "type": "ui_group",
+        "name": "Table des machines",
+        "tab": "ddbc70c12be45fd6",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f705bfedf066d3b4",
+        "type": "ui_group",
+        "name": "liste des employeurs",
+        "tab": "1802047c80adb821",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "af9b50a6c062bb67",
+        "type": "ui_tab",
+        "name": "Assistant IA",
+        "icon": "comment",
+        "order": 1
+    },
+    {
+        "id": "5ffb3d54c9e9d6c5",
+        "type": "ui_tab",
+        "name": "ChatGPT",
+        "icon": "comment",
+        "order": 1
+    },
+    {
+        "id": "a0acf56151999cac",
+        "type": "ui-theme",
+        "name": "custom theme",
+        "colors": {
+            "surface": "#e5ecff",
+            "primary": "#f2f2f2",
+            "bgPage": "#eeeeee",
+            "groupBg": "#fafafa",
+            "groupOutline": "#7c9dfd"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "30px",
+            "groupGap": "20px",
+            "groupBorderRadius": "10px",
+            "widgetGap": "24px"
+        }
+    },
+    {
+        "id": "c5b9614f4f21fd8a",
+        "type": "ui-page",
+        "name": "Accueil",
+        "ui": "955d5c99dc312b20",
+        "path": "/accueil",
+        "icon": "mdi-home",
+        "layout": "grid",
+        "theme": "a0acf56151999cac",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "ca54498309771a17",
+        "type": "ui-group",
+        "name": "Gestion de stock",
+        "page": "c5b9614f4f21fd8a",
+        "width": 4,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "bd94aece39e7eb65",
+        "type": "ui-group",
+        "name": "Infos du jour",
+        "page": "c5b9614f4f21fd8a",
+        "width": 12,
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "620474de8da80c26",
+        "type": "ui-spacer",
+        "group": "bd94aece39e7eb65",
+        "name": "spacer",
+        "order": 1,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "6204750686328b41",
+        "type": "ui-spacer",
+        "group": "bd94aece39e7eb65",
+        "name": "spacer",
+        "order": 2,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "620474fbaba8ff56",
+        "type": "ui-spacer",
+        "group": "bd94aece39e7eb65",
+        "name": "spacer",
+        "order": 4,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "620474f08d46885d",
+        "type": "ui-spacer",
+        "group": "bd94aece39e7eb65",
+        "name": "spacer",
+        "order": 6,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "62047513a206191f",
+        "type": "ui-spacer",
+        "group": "bd94aece39e7eb65",
+        "name": "spacer",
+        "order": 8,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "6204751e726a4cac",
+        "type": "ui-spacer",
+        "group": "bd94aece39e7eb65",
+        "name": "spacer",
+        "order": 9,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "5dc59726a1e1f8cd",
+        "type": "ui-group",
+        "name": "Énergie",
+        "page": "c5b9614f4f21fd8a",
+        "width": 4,
+        "height": "4",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "353f15bb67940c5c",
+        "type": "ui-group",
+        "name": "Temperatures",
+        "page": "c5b9614f4f21fd8a",
+        "width": 4,
+        "height": "4",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "63bd9a785720e74c",
+        "type": "ui-spacer",
+        "group": "5dc59726a1e1f8cd",
+        "name": "spacer",
+        "order": 3,
+        "width": 4,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "63bd9a9322a24566",
+        "type": "ui-spacer",
+        "group": "5dc59726a1e1f8cd",
+        "name": "spacer",
+        "order": 4,
+        "width": 4,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "63bd9ab1771f2e05",
+        "type": "ui-spacer",
+        "group": "5dc59726a1e1f8cd",
+        "name": "spacer",
+        "order": 5,
+        "width": 4,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "63bd9e1372a51e4e",
+        "type": "ui-spacer",
+        "group": "ca54498309771a17",
+        "name": "spacer",
+        "order": 5,
+        "width": 4,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "346da6900bdd3839",
+        "type": "ui-theme",
+        "name": "Theme 3",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#ffffff",
+            "groupBg": "#d6d6d6",
+            "groupOutline": "#001eff"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "98ae31397cacb0a7",
+        "type": "ui-page",
+        "name": "assistant IA",
+        "ui": "955d5c99dc312b20",
+        "path": "/assistant-IA",
+        "icon": "mdi-robot",
+        "layout": "grid",
+        "theme": "a0acf56151999cac",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "33ce8462e5bb13fb",
+        "type": "ui-page",
+        "name": "Temps de travail",
+        "ui": "955d5c99dc312b20",
+        "path": "/temps-de-travail",
+        "icon": "mdi-clock-outline",
+        "layout": "grid",
+        "theme": "a0acf56151999cac",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "8db7caba2032141e",
+        "type": "ui-page",
+        "name": "Consommation d’énergie",
+        "ui": "955d5c99dc312b20",
+        "path": "/consommation-energie",
+        "icon": "mdi-flash",
+        "layout": "grid",
+        "theme": "a0acf56151999cac",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 6,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "829f3f06a818a879",
+        "type": "ui-page",
+        "name": "Gestion de stock",
+        "ui": "955d5c99dc312b20",
+        "path": "/Gestion-de-stock",
+        "icon": "mdi-warehouse",
+        "layout": "grid",
+        "theme": "a0acf56151999cac",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 5,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "b86dda475992c359",
+        "type": "ui-group",
+        "name": "Zone",
+        "page": "829f3f06a818a879",
+        "width": 12,
+        "height": "1",
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "c351b129620b2923",
+        "type": "ui-group",
+        "name": "Chat gpt",
+        "page": "98ae31397cacb0a7",
+        "width": 12,
+        "height": "5",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "9dcab4df6f4b3d3a",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": ""
+    },
+    {
+        "id": "0020cc8e51e80d0b",
+        "type": "MySQLdatabase",
+        "name": "BDD\"textrack_systeme\"",
+        "host": "localhost",
+        "port": "3306",
+        "db": "textrack_systeme",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "bea617bb1728c969",
+        "type": "ui-group",
+        "name": "Group 9",
+        "page": "829f3f06a818a879",
+        "width": 12,
+        "height": 1,
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "true",
+        "groupType": "default"
+    },
+    {
+        "id": "5465f1245cc5e1cf",
+        "type": "ui-group",
+        "name": "Table de temps de taravil",
+        "page": "33ce8462e5bb13fb",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a73ec5b4af4a0707",
+        "type": "ui-group",
+        "name": "Graphe",
+        "page": "33ce8462e5bb13fb",
+        "width": 12,
+        "height": 1,
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "6870b89b7bf6212f",
+        "type": "ui-spacer",
+        "group": "a73ec5b4af4a0707",
+        "name": "spacer",
+        "order": 1,
+        "width": 1,
+        "height": 6,
+        "className": ""
+    },
+    {
+        "id": "6870bd608463c4fd",
+        "type": "ui-spacer",
+        "group": "a73ec5b4af4a0707",
+        "name": "spacer",
+        "order": 3,
+        "width": 1,
+        "height": 6,
+        "className": ""
+    },
+    {
+        "id": "69188d77b01dc7dd",
+        "type": "ui-spacer",
+        "group": "5465f1245cc5e1cf",
+        "name": "spacer",
+        "order": 2,
+        "width": 4,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "69188f565934be67",
+        "type": "ui-spacer",
+        "group": "5465f1245cc5e1cf",
+        "name": "spacer",
+        "order": 4,
+        "width": 4,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "f6d06b2c.872d98",
+        "type": "MySQLdatabase",
+        "name": "TexTrackDB",
+        "host": "localhost",
+        "port": "3306",
+        "db": "textrack",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "4327cd6d.0c1904",
+        "type": "ui_tab",
+        "name": "Connexion",
+        "icon": "person",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "f342f2e3.eed84",
+        "type": "ui_tab",
+        "name": "Admin",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "a5bd828b.6c1fd",
+        "type": "ui_tab",
+        "name": "Utilisateur",
+        "icon": "face",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "f9428e22.f4aa9",
+        "type": "ui_group",
+        "name": "Login",
+        "tab": "4327cd6d.0c1904",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "group_login",
+        "type": "ui_group",
+        "name": "Login",
+        "tab": "af9b50a6c062bb67",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0e8a13fb80ad63d8",
+        "type": "ui-page",
+        "name": "Connexion",
+        "ui": "955d5c99dc312b20",
+        "path": "/Connexion",
+        "icon": "mdi-account-circle",
+        "layout": "grid",
+        "theme": "a0acf56151999cac",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "646273109c342b7b",
+        "type": "ui-group",
+        "name": "Login",
+        "page": "0e8a13fb80ad63d8",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "true",
+        "groupType": "default"
+    },
+    {
+        "id": "5defd59ddd53b29c",
+        "type": "ui-spacer",
+        "group": "",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 1,
+        "width": 12,
+        "height": 3,
+        "className": ""
+    },
+    {
+        "id": "d89f3bf8198f0393",
+        "type": "ui-spacer",
+        "group": "",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 1,
+        "width": 1,
+        "height": 5,
+        "className": ""
+    },
+    {
+        "id": "30b4a9e2b2262451",
+        "type": "MySQLdatabase",
+        "name": "adem sql",
+        "host": "localhost",
+        "port": "4433",
+        "db": "textrack_systeme",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "fe7fcff27f330d99",
+        "type": "ui-theme",
+        "name": "custom theme",
+        "colors": {
+            "surface": "#e5ecff",
+            "primary": "#f2f2f2",
+            "bgPage": "#eeeeee",
+            "groupBg": "#fafafa",
+            "groupOutline": "#7c9dfd"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "30px",
+            "groupGap": "20px",
+            "groupBorderRadius": "10px",
+            "widgetGap": "24px"
+        }
+    },
+    {
+        "id": "a0f12960877be706",
+        "type": "ui-group",
+        "name": "graphe",
+        "page": "",
+        "width": 12,
+        "height": 1,
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "dbb56b6595c589b2",
+        "type": "ui-group",
+        "name": "table de consommation",
+        "page": "",
+        "width": 12,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "15b3876114bf893e",
+        "type": "ui-theme",
+        "name": "custom theme",
+        "colors": {
+            "surface": "#e5ecff",
+            "primary": "#f2f2f2",
+            "bgPage": "transparent",
+            "groupBg": "#fafafa",
+            "groupOutline": "#7c9dfd"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "30px",
+            "groupGap": "20px",
+            "groupBorderRadius": "10px",
+            "widgetGap": "24px"
+        }
+    },
+    {
+        "id": "3d454a1b4c7b5b4b",
+        "type": "ui-group",
+        "name": "Tableau de consommation d'énergie",
+        "page": "",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "7a72ccda1a025a12",
+        "type": "ui-group",
+        "name": "Graphe",
+        "page": "",
+        "width": 12,
+        "height": 1,
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "6b0710cafe6c3595",
+        "type": "ui-spacer",
+        "group": "b86dda475992c359",
+        "name": "spacer",
+        "order": 2,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "6b071180036d74a0",
+        "type": "ui-spacer",
+        "group": "b86dda475992c359",
+        "name": "spacer",
+        "order": 4,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "6b07121dbfb0cc85",
+        "type": "ui-spacer",
+        "group": "b86dda475992c359",
+        "name": "spacer",
+        "order": 6,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "6b62faf627f7e18a",
+        "type": "ui-spacer",
+        "group": "bea617bb1728c969",
+        "name": "spacer",
+        "order": 1,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "c6113c28a60fb60e",
+        "type": "function",
+        "z": "a5d84018b6903d4b",
+        "name": "Génération des données",
+        "func": "const data = {\n    temperature_ZP: (Math.random() * 10 + 20).toFixed(2),\n    temperature_ZC: (Math.random() * 10 + 20).toFixed(2),\n    temperature_ZT: (Math.random() * 10 + 20).toFixed(2),\n    temperature_MP: (Math.random() * 10 + 20).toFixed(2),\n    humidity: (Math.random() * 30 + 50).toFixed(2),\n    operators: Math.floor(Math.random() * 100),\n    stock: 500,\n    coupe: 400\n};\n\nreturn [\n    { payload: data.temperature_ZP + \" °C\" },\n    { payload: data.temperature_ZC + \" °C\" },\n    { payload: data.temperature_ZT + \" °C\" },\n    { payload: data.temperature_MP + \" °C\" },\n    { payload: data.humidity + \" %\" },\n    { payload: data.operators + \" opérateurs\" },\n    { payload: data.stock + \" rouleaux\" },\n    { payload: data.coupe + \" coupes\" }\n];",
+        "outputs": 8,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 770,
+        "y": 340,
+        "wires": [
+            [
+                "b393e230f9f7a317"
+            ],
+            [
+                "b1608aa7e82671e7"
+            ],
+            [
+                "4eb416a21344f275"
+            ],
+            [
+                "e1d45f7a8829930d"
+            ],
+            [
+                "57c79e32b7ddc9c7"
+            ],
+            [
+                "65a7f1ef5e0e4ff1"
+            ],
+            [
+                "cf0378c4f3b0dff6"
+            ],
+            [
+                "4e6dd52e8f5f1aa9"
+            ]
+        ]
+    },
+    {
+        "id": "b393e230f9f7a317",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "353f15bb67940c5c",
+        "order": 2,
+        "width": "",
+        "height": "",
+        "name": "Temp ZP",
+        "label": "Température ZP",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1180,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "b1608aa7e82671e7",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "353f15bb67940c5c",
+        "order": 3,
+        "width": "",
+        "height": "",
+        "name": "Temp ZC",
+        "label": "Température ZC",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1180,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "4eb416a21344f275",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "353f15bb67940c5c",
+        "order": 5,
+        "width": "",
+        "height": "",
+        "name": "Temp ZT",
+        "label": "Température ZT",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1180,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "e1d45f7a8829930d",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "353f15bb67940c5c",
+        "order": 4,
+        "width": "",
+        "height": "",
+        "name": "Temp MG",
+        "label": "Température MP",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1240,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "57c79e32b7ddc9c7",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "ca54498309771a17",
+        "order": 4,
+        "width": "",
+        "height": "",
+        "name": "Humidité",
+        "label": "Humidité",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1180,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "65a7f1ef5e0e4ff1",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "5dc59726a1e1f8cd",
+        "order": 2,
+        "width": "",
+        "height": "",
+        "name": "Opérateurs",
+        "label": "Nombre d'opérateurs",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1190,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "cf0378c4f3b0dff6",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "ca54498309771a17",
+        "order": 3,
+        "width": "",
+        "height": "",
+        "name": "Stock",
+        "label": "Stock de rouleaux",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1170,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "4e6dd52e8f5f1aa9",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "ca54498309771a17",
+        "order": 2,
+        "width": "",
+        "height": "",
+        "name": "Coupes",
+        "label": "Nombre de coupes",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1180,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "0a9cd3f935b5b34f",
+        "type": "function",
+        "z": "a5d84018b6903d4b",
+        "name": "Générer heure/date/temp",
+        "func": "let now = new Date();\nmsg.payload = {\n    heure: now.toLocaleTimeString(),\n    date: now.toLocaleDateString(),\n    temperature: (Math.random() * 10 + 20).toFixed(2)\n};\n\nreturn [\n    {\n        payload: `<span class=\"heure\">🕒 ${msg.payload.heure}</span>`,\n        ui_control: { className: \"heure-card\" }\n    },\n    {\n        payload: `<span class=\"date\">📅 ${msg.payload.date}</span>`,\n        ui_control: { className: \"date-card\" }\n    },\n    {\n        payload: `<span class=\"temperature\">🌡️ ${msg.payload.temperature} °C</span>`,\n        ui_control: { className: \"temp-card\" }\n    }\n];\n",
+        "outputs": 3,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 60,
+        "wires": [
+            [
+                "51d3d8f5b7b58cfc"
+            ],
+            [
+                "02bffefcbf00fa77"
+            ],
+            [
+                "3e802e299ae2a56c"
+            ]
+        ]
+    },
+    {
+        "id": "51d3d8f5b7b58cfc",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "bd94aece39e7eb65",
+        "order": 5,
+        "width": 2,
+        "height": "",
+        "name": "Affichage Heure",
+        "label": "Heure:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": true,
+        "font": "Arial Black,Arial Black,Gadget,sans-serif",
+        "fontSize": "18",
+        "color": "#509ab7",
+        "wrapText": false,
+        "className": "",
+        "x": 1010,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "3e802e299ae2a56c",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "bd94aece39e7eb65",
+        "order": 7,
+        "width": 2,
+        "height": "",
+        "name": "Affichage Température",
+        "label": "Température:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": true,
+        "font": "Arial Black,Arial Black,Gadget,sans-serif",
+        "fontSize": "18",
+        "color": "#509ab7",
+        "wrapText": false,
+        "className": "",
+        "x": 1030,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "02bffefcbf00fa77",
+        "type": "ui-text",
+        "z": "a5d84018b6903d4b",
+        "group": "bd94aece39e7eb65",
+        "order": 3,
+        "width": 2,
+        "height": "",
+        "name": "Affichage Date",
+        "label": "Date:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": true,
+        "font": "Arial Black,Arial Black,Gadget,sans-serif",
+        "fontSize": "18",
+        "color": "#509ab7",
+        "wrapText": false,
+        "className": "",
+        "x": 1010,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "e020747791040c6a",
+        "type": "inject",
+        "z": "a5d84018b6903d4b",
+        "name": "Simuler données",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "3",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 350,
+        "y": 220,
+        "wires": [
+            [
+                "0a9cd3f935b5b34f",
+                "c6113c28a60fb60e",
+                "f44b7f41d9278d15",
+                "3be6e6d3d74a0b83",
+                "a1b241abb85f21cc"
+            ]
+        ]
+    },
+    {
+        "id": "f44b7f41d9278d15",
+        "type": "function",
+        "z": "a5d84018b6903d4b",
+        "name": "Consommation énergie (kW)",
+        "func": "msg.payload = Math.floor(Math.random() * 5000) + 1000;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 760,
+        "y": 560,
+        "wires": [
+            [
+                "df64882e5d08b679"
+            ]
+        ]
+    },
+    {
+        "id": "df64882e5d08b679",
+        "type": "ui-gauge",
+        "z": "a5d84018b6903d4b",
+        "name": "Énergie (kW)",
+        "group": "5dc59726a1e1f8cd",
+        "order": 1,
+        "width": "",
+        "height": 8,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "consommation d'énergie",
+        "units": " kW",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#00ff62"
+            },
+            {
+                "from": "2500",
+                "color": "#fff700"
+            },
+            {
+                "from": "3500",
+                "color": "#ff0000"
+            }
+        ],
+        "min": "1",
+        "max": "6000",
+        "sizeThickness": "17",
+        "sizeGap": "25",
+        "sizeKeyThickness": "12",
+        "className": "gauge-energie",
+        "x": 1190,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "3be6e6d3d74a0b83",
+        "type": "function",
+        "z": "a5d84018b6903d4b",
+        "name": "Température magasin",
+        "func": "msg.payload = (Math.random() * 20 + 20).toFixed(1); // 20.0 à 40.0 °C\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 620,
+        "wires": [
+            [
+                "72f54fc6f230fc4e"
+            ]
+        ]
+    },
+    {
+        "id": "72f54fc6f230fc4e",
+        "type": "ui-gauge",
+        "z": "a5d84018b6903d4b",
+        "name": "Température Magasin",
+        "group": "353f15bb67940c5c",
+        "order": 1,
+        "width": 4,
+        "height": 8,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Temperature Magasin",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "10",
+                "color": "#00ff59"
+            },
+            {
+                "from": "25",
+                "color": "#e1ff00"
+            },
+            {
+                "from": "30",
+                "color": "#ff0000"
+            }
+        ],
+        "min": "10",
+        "max": "50",
+        "sizeThickness": "17",
+        "sizeGap": "25",
+        "sizeKeyThickness": "12",
+        "className": "",
+        "x": 1220,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "a1b241abb85f21cc",
+        "type": "function",
+        "z": "a5d84018b6903d4b",
+        "name": "stock de rouleau",
+        "func": "let stock = 500;\nlet coupe = 400;\n\nlet stock_dispo = stock - coupe;\n\nmsg.payload = stock_dispo; // valeur pour la jauge\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 680,
+        "wires": [
+            [
+                "db5d02020f0c4368"
+            ]
+        ]
+    },
+    {
+        "id": "5e73bdb55793fd2f",
+        "type": "inject",
+        "z": "a5d84018b6903d4b",
+        "name": "Simuler stock et coupe",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 760,
+        "y": 760,
+        "wires": [
+            [
+                "9c67be0c013aa2d5"
+            ]
+        ]
+    },
+    {
+        "id": "9c67be0c013aa2d5",
+        "type": "function",
+        "z": "a5d84018b6903d4b",
+        "name": "Calcul stock dispo",
+        "func": "let stock = 500;  // stock max\nlet coupe = 120;  // coupe effectuée\nlet stock_dispo = stock - coupe;\n\n// Sortie 1 : vers la jauge\nlet msg1 = {\n    payload: stock_dispo\n};\n\n// Sortie 2 : afficher stock total\nlet msg2 = {\n    payload: stock\n};\n\n// Sortie 3 : afficher coupe\nlet msg3 = {\n    payload: coupe\n};\n\nreturn [msg1, msg2, msg3];\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1010,
+        "y": 760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "db5d02020f0c4368",
+        "type": "ui-gauge",
+        "z": "a5d84018b6903d4b",
+        "name": "Stock de rouleau",
+        "group": "ca54498309771a17",
+        "order": 1,
+        "width": 4,
+        "height": 8,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Stock de rouleau",
+        "units": "rouleaux",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#00ff59"
+            },
+            {
+                "from": "250",
+                "color": "#e1ff00"
+            },
+            {
+                "from": "500",
+                "color": "#ff0000"
+            }
+        ],
+        "min": "0",
+        "max": "700",
+        "sizeThickness": "17",
+        "sizeGap": "25",
+        "sizeKeyThickness": "12",
+        "className": "",
+        "x": 1210,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "2cb2f038cf4cd7c0",
+        "type": "ui-template",
+        "z": "a5d84018b6903d4b",
+        "group": "",
+        "page": "",
+        "ui": "955d5c99dc312b20",
+        "name": "logo",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <!-- Teleport the button to the #app-bar-actions area when mounted -->\n    <Teleport v-if=\"mounted\" to=\"#app-bar-title\">\n        <img height=\"70px\" src=\"https://raw.githubusercontent.com/rayen-hentati/tex-track/main/assets/textrack-logo.png\"></img>\n    </Teleport>\n</template>\n\n<script>\n    export default {\n        data() {\n            return {\n                mounted: false\n            }\n        },\n        mounted() {\n            // Set mounted to true when the component is mounted\n            this.mounted = true\n        }\n    }\n</script>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "widget:ui",
+        "className": "",
+        "x": 490,
+        "y": 900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5e0e5488292c94b8",
+        "type": "ui-template",
+        "z": "a5d84018b6903d4b",
+        "group": "",
+        "page": "",
+        "ui": "955d5c99dc312b20",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<style>\n\n/* Appliquer un style au gauge énergie */\n.gauge-energie .gauge-value {\n  font-size: 24px !important;\n  font-weight: bold;\n  color: #1A237E !important;\n}\n\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "widget:ui",
+        "className": "gauge-energie",
+        "x": 860,
+        "y": 900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "78249c155f570b3b",
+        "type": "ui-template",
+        "z": "a5d84018b6903d4b",
+        "group": "",
+        "page": "",
+        "ui": "955d5c99dc312b20",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": ".container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  height: 100%;\n  background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);\n}\n\n.login-box {\n  display: flex;\n  background: #ffffff33;\n  /* transparence douce */\n  border-radius: 16px;\n  overflow: hidden;\n  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);\n  max-width: 1000px;\n  /* agrandi */\n  width: 90%;\n  height: 400px;\n}\n\n.welcome-section {\n  flex: 1;\n  background: linear-gradient(135deg, #4856ec9b, #7289f1);\n  color: white;\n  padding: 2rem;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n}\n\n.welcome-section h2 {\n  font-size: 2.2rem;\n  margin-bottom: 0.5rem;\n}\n\n.welcome-section p {\n  font-size: 1rem;\n}\n\n.form-section {\n  flex: 1;\n  padding: 2rem;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  background: rgba(255, 255, 255, 0.8);\n  /* fond blanc semi-transparent */\n  border-radius: 0 16px 16px 0;\n}\n\n.form-section h3 {\n  text-align: center;\n  margin-bottom: 1.5rem;\n}\n\n.input {\n  margin-bottom: 1rem;\n}\n\n.btn-login {\n  background-color: #4856ec;\n  color: white;\n}\n\n.btn-login:hover {\n  background-color: #3546cc;\n}\n\n.btn-logout {\n  margin-top: 10px;\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "site:style",
+        "className": "",
+        "x": 1180,
+        "y": 860,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b2a9070fe31336a1",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "Préparer SELECT",
+        "func": "msg.topic = \"SELECT * FROM magasin WHERE qr_code = ?\";\nmsg.payload = [msg.payload];\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 180,
+        "wires": [
+            [
+                "f8023e3abc1653e9"
+            ]
+        ]
+    },
+    {
+        "id": "abc488b32a29a575",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "Préparer INSERT + DELETE",
+        "func": "if (msg.payload.length > 0) {\n    var qr = msg.payload[0].qr_code;\n\n    msg.insert = {\n        topic: \"INSERT INTO coupe (qr_code) VALUES (?)\",\n        payload: [qr]\n    };\n\n    msg.delete = {\n        topic: \"DELETE FROM magasin WHERE qr_code = ?\",\n        payload: [qr]\n    };\n\n    return [msg.insert, msg.delete];\n} else {\n    return [null, null];\n}",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 180,
+        "wires": [
+            [
+                "1f118b780db9447a"
+            ],
+            [
+                "a8cf183ccb69d135"
+            ]
+        ]
+    },
+    {
+        "id": "f8023e3abc1653e9",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Lire depuis magasin",
+        "x": 640,
+        "y": 180,
+        "wires": [
+            [
+                "abc488b32a29a575"
+            ]
+        ]
+    },
+    {
+        "id": "1f118b780db9447a",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Ajouter dans coupe",
+        "x": 1170,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a8cf183ccb69d135",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Supprimer de magasin",
+        "x": 1180,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dc871f8ff5f6075c",
+        "type": "pythonshell in",
+        "z": "e2cf55f4a7813949",
+        "name": "scanner QR et code a barre",
+        "pyfile": "./vision/capture.py",
+        "virtualenv": "",
+        "continuous": false,
+        "stdInData": false,
+        "x": 500,
+        "y": 460,
+        "wires": [
+            [
+                "2a10709250c90ba3",
+                "b2a9070fe31336a1",
+                "7b506d35fcfd9b97",
+                "2f38397b4f83a743"
+            ]
+        ]
+    },
+    {
+        "id": "2a10709250c90ba3",
+        "type": "debug",
+        "z": "e2cf55f4a7813949",
+        "name": "✅ QR Code détecté",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 970,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "0ef555ddd4325ae6",
+        "type": "pythonshell in",
+        "z": "e2cf55f4a7813949",
+        "name": "Scanner QR pour ajout",
+        "pyfile": "./vision/capture.py",
+        "virtualenv": "",
+        "continuous": false,
+        "stdInData": false,
+        "x": 480,
+        "y": 560,
+        "wires": [
+            [
+                "0c80b89273d33a1b",
+                "743668194fdda56b",
+                "a6904f4197308292"
+            ]
+        ]
+    },
+    {
+        "id": "0c80b89273d33a1b",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "Check si QR existe",
+        "func": "msg.qr_code = msg.payload;\nmsg.topic = \"SELECT * FROM magasin WHERE qr_code = ?\";\nmsg.payload = [msg.payload];\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 850,
+        "y": 560,
+        "wires": [
+            [
+                "85b127b4bd620a79"
+            ]
+        ]
+    },
+    {
+        "id": "85b127b4bd620a79",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Vérifier dans magasin",
+        "x": 1080,
+        "y": 560,
+        "wires": [
+            [
+                "4e65b6543f505166"
+            ]
+        ]
+    },
+    {
+        "id": "4e65b6543f505166",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "Ajouter si inexistant",
+        "func": "if (msg.payload.length === 0) {\n    return {\n        topic: \"INSERT INTO magasin (qr_code) VALUES (?)\",\n        payload: [msg.qr_code]\n    };\n} else {\n    return null;\n}",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1290,
+        "y": 560,
+        "wires": [
+            [
+                "f53133d0d1da6bca"
+            ]
+        ]
+    },
+    {
+        "id": "f53133d0d1da6bca",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Insérer dans magasin",
+        "x": 1500,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "109ad5df63369e25",
+        "type": "ui-button",
+        "z": "e2cf55f4a7813949",
+        "group": "b86dda475992c359",
+        "name": "Scan magasin",
+        "label": "Scan Magasin",
+        "order": 1,
+        "width": 2,
+        "height": 2,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "textrack-btn",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "num",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 240,
+        "y": 560,
+        "wires": [
+            [
+                "0ef555ddd4325ae6"
+            ]
+        ]
+    },
+    {
+        "id": "17469f08ca07fe42",
+        "type": "ui-button",
+        "z": "e2cf55f4a7813949",
+        "group": "b86dda475992c359",
+        "name": "scan coupe",
+        "label": "scan coupe",
+        "order": 3,
+        "width": 2,
+        "height": 2,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "textrack-btn",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 240,
+        "y": 460,
+        "wires": [
+            [
+                "dc871f8ff5f6075c"
+            ]
+        ]
+    },
+    {
+        "id": "493483e7ac76c20d",
+        "type": "ui-button",
+        "z": "e2cf55f4a7813949",
+        "group": "b86dda475992c359",
+        "name": "Produit terminé",
+        "label": "Produit terminé",
+        "order": 5,
+        "width": 2,
+        "height": 2,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "textrack-btn",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 190,
+        "y": 700,
+        "wires": [
+            [
+                "86d96f9a7c96396c"
+            ]
+        ]
+    },
+    {
+        "id": "86d96f9a7c96396c",
+        "type": "pythonshell in",
+        "z": "e2cf55f4a7813949",
+        "name": "Scanner produit terminé",
+        "pyfile": "./vision/capture.py",
+        "virtualenv": "",
+        "continuous": false,
+        "stdInData": false,
+        "x": 430,
+        "y": 700,
+        "wires": [
+            [
+                "2171bcc1707d9d60",
+                "74507aa7488aa08f",
+                "3b3ea756ddef6ae2"
+            ]
+        ]
+    },
+    {
+        "id": "2171bcc1707d9d60",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "Préparer SELECT coupe",
+        "func": "msg.qr_code = msg.payload;\nmsg.topic = \"SELECT * FROM coupe WHERE qr_code = ?\";\nmsg.payload = [msg.qr_code];\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 690,
+        "y": 700,
+        "wires": [
+            [
+                "b23af996ec1b457e"
+            ]
+        ]
+    },
+    {
+        "id": "b23af996ec1b457e",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Lire depuis coupe",
+        "x": 940,
+        "y": 700,
+        "wires": [
+            [
+                "84eec997fe7817ad"
+            ]
+        ]
+    },
+    {
+        "id": "84eec997fe7817ad",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "Préparer INSERT + DELETE",
+        "func": "if (msg.payload.length > 0) {\n    var qr = msg.qr_code;\n\n    msg.insert = {\n        topic: \"INSERT INTO produit_termine (qr_code) VALUES (?)\",\n        payload: [qr]\n    };\n\n    msg.delete = {\n        topic: \"DELETE FROM coupe WHERE qr_code = ?\",\n        payload: [qr]\n    };\n\n    return [msg.insert, msg.delete];\n} else {\n    return [null, null];\n}",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1220,
+        "y": 700,
+        "wires": [
+            [
+                "458f5bd44aaed319"
+            ],
+            [
+                "a8e5ae7006625e92"
+            ]
+        ]
+    },
+    {
+        "id": "458f5bd44aaed319",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Ajouter dans produit_termine",
+        "x": 1500,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a8e5ae7006625e92",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Supprimer de coupe",
+        "x": 1490,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7879a18b92538e35",
+        "type": "ui-button",
+        "z": "e2cf55f4a7813949",
+        "group": "b86dda475992c359",
+        "name": "Supprimer produit ",
+        "label": "Supprimer produit terminé",
+        "order": 7,
+        "width": 2,
+        "height": 2,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "textrack-btn big",
+        "icon": "textrack-btn big",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 250,
+        "y": 940,
+        "wires": [
+            [
+                "deeb9ac8306bd3bf"
+            ]
+        ]
+    },
+    {
+        "id": "deeb9ac8306bd3bf",
+        "type": "pythonshell in",
+        "z": "e2cf55f4a7813949",
+        "name": "Scanner produit à supprimer",
+        "pyfile": "./vision/capture.py",
+        "virtualenv": "",
+        "continuous": false,
+        "stdInData": false,
+        "x": 540,
+        "y": 960,
+        "wires": [
+            [
+                "d9c6de1c2faca81e",
+                "fb0dc893ad035955",
+                "d858eee8e15f7034"
+            ]
+        ]
+    },
+    {
+        "id": "d9c6de1c2faca81e",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "Supprimer des 3 tables",
+        "func": "let qr = msg.payload;\n\nlet delete1 = {\n    topic: \"DELETE FROM produit_termine WHERE qr_code = ?\",\n    payload: [qr]\n};\n\nlet delete2 = {\n    topic: \"DELETE FROM magasin WHERE qr_code = ?\",\n    payload: [qr]\n};\n\nlet delete3 = {\n    topic: \"DELETE FROM coupe WHERE qr_code = ?\",\n    payload: [qr]\n};\n\n// ⚠️ Il faut retourner chaque message dans un tableau, même seul\nreturn [[delete1], [delete2], [delete3]];\n",
+        "outputs": 3,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 940,
+        "wires": [
+            [
+                "403dbcb754043532"
+            ],
+            [
+                "fb528f03331de1f5"
+            ],
+            [
+                "84b8842b81e4d599"
+            ]
+        ]
+    },
+    {
+        "id": "403dbcb754043532",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Supprimer de produit_termine",
+        "x": 1120,
+        "y": 880,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fb528f03331de1f5",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Supprimer de magasin",
+        "x": 1110,
+        "y": 940,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "84b8842b81e4d599",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Supprimer de coupe",
+        "x": 1110,
+        "y": 1040,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7b506d35fcfd9b97",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "notification qr scanne",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    msg.topic = \"error\"; // ❌ affichera une notif rouge dans dashboard 2.0\n    msg.payload = \"❌ QR Code non reconnu !\";\n} else {\n    msg.topic = \"success\"; // ✅ notif verte\n    msg.payload = \"✅ QR Code scanné avec succès !\";\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 960,
+        "y": 300,
+        "wires": [
+            [
+                "67c307711a8f6f52"
+            ]
+        ]
+    },
+    {
+        "id": "67c307711a8f6f52",
+        "type": "ui-notification",
+        "z": "e2cf55f4a7813949",
+        "ui": "955d5c99dc312b20",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "5",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "",
+        "raw": false,
+        "className": "",
+        "name": "submit-notification",
+        "x": 1210,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "743668194fdda56b",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "notification qr scanne",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    msg.topic = \"error\"; // ❌ affichera une notif rouge dans dashboard 2.0\n    msg.payload = \"❌ QR Code non reconnu !\";\n} else {\n    msg.topic = \"success\"; // ✅ notif verte\n    msg.payload = \"✅ QR Code scanné avec succès !\";\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 860,
+        "y": 620,
+        "wires": [
+            [
+                "bf6720c944ad6df0"
+            ]
+        ]
+    },
+    {
+        "id": "bf6720c944ad6df0",
+        "type": "ui-notification",
+        "z": "e2cf55f4a7813949",
+        "ui": "955d5c99dc312b20",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "5",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "raw": false,
+        "className": "",
+        "name": "submit-notification",
+        "x": 1070,
+        "y": 620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "74507aa7488aa08f",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "notification qr scanne",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    msg.topic = \"error\"; // ❌ affichera une notif rouge dans dashboard 2.0\n    msg.payload = \"❌ QR Code non reconnu !\";\n} else {\n    msg.topic = \"success\"; // ✅ notif verte\n    msg.payload = \"✅ QR Code scanné avec succès !\";\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 820,
+        "wires": [
+            [
+                "5397e4c603c557ae"
+            ]
+        ]
+    },
+    {
+        "id": "5397e4c603c557ae",
+        "type": "ui-notification",
+        "z": "e2cf55f4a7813949",
+        "ui": "955d5c99dc312b20",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "5",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "raw": false,
+        "className": "",
+        "name": "submit-notification",
+        "x": 1050,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fb0dc893ad035955",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "name": "notification qr scanne",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    msg.topic = \"error\"; // ❌ affichera une notif rouge dans dashboard 2.0\n    msg.payload = \"❌ QR Code non reconnu !\";\n} else {\n    msg.topic = \"success\"; // ✅ notif verte\n    msg.payload = \"✅ QR Code scanné avec succès !\";\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 1140,
+        "wires": [
+            [
+                "877472be1b46f249"
+            ]
+        ]
+    },
+    {
+        "id": "877472be1b46f249",
+        "type": "ui-notification",
+        "z": "e2cf55f4a7813949",
+        "ui": "955d5c99dc312b20",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "5",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "raw": false,
+        "className": "",
+        "name": "submit-notification",
+        "x": 1090,
+        "y": 1140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "51e44086474ead84",
+        "type": "ui-template",
+        "z": "e2cf55f4a7813949",
+        "group": "",
+        "page": "829f3f06a818a879",
+        "ui": "",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<style>\n\n/* 🔹 Supprime tout le style par défaut du bouton */\n.v-btn {\n  background: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  padding: 0 !important;\n}\n\n/* 🔵 Style personnalisé propre */\n.textrack-btn {\n  background-color: #1976D2 !important;\n  color: #fff !important;\n  font-size: 18px;\n  font-weight: 600;\n  border-radius: 12px;\n  padding: 14px 28px;\n  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);\n  transition: all 0.3s ease-in-out;\n  text-transform: none;\n  display: inline-block;\n  text-align: center;\n  width: 100%;\n  height: auto;\n}\n\n/* 🎯 Hover effect */\n.textrack-btn:hover {\n  background-color: #004BA0 !important;\n  transform: scale(1.03);\n}\n\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "page:style",
+        "className": "",
+        "x": 1010,
+        "y": 1340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c4ed542e932d344e",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "tracabilité Scan magasin",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    return [null, null]; // Rien à faire\n} else {\n    msg.qr_code = payload;\n    msg.action = \"Scan magasin\"; // Change selon le cas\n\n    // Sortie 1 → insertion SQL\n    let insertMsg = {\n        topic: \"INSERT INTO historique_actions_scan (code_produit, action) VALUES (?, ?)\",\n        payload: [msg.qr_code, msg.action]\n    };\n\n    // Sortie 2 → rafraîchissement tableau (juste un déclencheur)\n    let refreshMsg = { payload: \"refresh\" };\n\n    return [insertMsg, refreshMsg];\n}\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 1700,
+        "wires": [
+            [
+                "44f70968609827dc"
+            ],
+            [
+                "310368edebb37353"
+            ]
+        ]
+    },
+    {
+        "id": "44f70968609827dc",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "",
+        "x": 890,
+        "y": 1860,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a6904f4197308292",
+        "type": "link out",
+        "z": "e2cf55f4a7813949",
+        "name": "tracabilité scan magasin",
+        "mode": "link",
+        "links": [
+            "510e6a7a2d13cb96"
+        ],
+        "x": 665,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "510e6a7a2d13cb96",
+        "type": "link in",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "link in 1",
+        "links": [
+            "a6904f4197308292"
+        ],
+        "x": 245,
+        "y": 1680,
+        "wires": [
+            [
+                "c4ed542e932d344e"
+            ]
+        ]
+    },
+    {
+        "id": "2f38397b4f83a743",
+        "type": "link out",
+        "z": "e2cf55f4a7813949",
+        "name": "tracabilité scan coupe",
+        "mode": "link",
+        "links": [
+            "50df46c47cee86e2"
+        ],
+        "x": 565,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "06bbe40eef84c99d",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "tracabilité Scan coupe",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    return [null, null]; // Rien à faire\n} else {\n    msg.qr_code = payload;\n    msg.action = \"Scan coupe\"; // Change selon le cas\n\n    // Sortie 1 → insertion SQL\n    let insertMsg = {\n        topic: \"INSERT INTO historique_actions_scan (code_produit, action) VALUES (?, ?)\",\n        payload: [msg.qr_code, msg.action]\n    };\n\n    // Sortie 2 → rafraîchissement tableau (juste un déclencheur)\n    let refreshMsg = { payload: \"refresh\" };\n\n    return [insertMsg, refreshMsg];\n}\n\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 1800,
+        "wires": [
+            [
+                "44f70968609827dc"
+            ],
+            [
+                "310368edebb37353"
+            ]
+        ]
+    },
+    {
+        "id": "50df46c47cee86e2",
+        "type": "link in",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "link in 2",
+        "links": [
+            "2f38397b4f83a743"
+        ],
+        "x": 245,
+        "y": 1780,
+        "wires": [
+            [
+                "06bbe40eef84c99d"
+            ]
+        ]
+    },
+    {
+        "id": "766bdba9274efc8d",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "tracabilité Produit terminé",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    return [null, null]; // Rien à faire\n} else {\n    msg.qr_code = payload;\n    msg.action = \"Produit terminé\"; // Change selon le cas\n\n    // Sortie 1 → insertion SQL\n    let insertMsg = {\n        topic: \"INSERT INTO historique_actions_scan (code_produit, action) VALUES (?, ?)\",\n        payload: [msg.qr_code, msg.action]\n    };\n\n    // Sortie 2 → rafraîchissement tableau (juste un déclencheur)\n    let refreshMsg = { payload: \"refresh\" };\n\n    return [insertMsg, refreshMsg];\n}\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 1880,
+        "wires": [
+            [
+                "44f70968609827dc"
+            ],
+            [
+                "310368edebb37353"
+            ]
+        ]
+    },
+    {
+        "id": "53b15a9a6cc42838",
+        "type": "link in",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "link in 3",
+        "links": [
+            "3b3ea756ddef6ae2"
+        ],
+        "x": 245,
+        "y": 1860,
+        "wires": [
+            [
+                "766bdba9274efc8d"
+            ]
+        ]
+    },
+    {
+        "id": "d6b04d390eb114b4",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "tracabilité Suppression produit",
+        "func": "let payload = (msg.payload || \"\").toString().trim();\n\nif (payload === \"\" || payload === \"Aucun QR Code détecté\") {\n    return [null, null]; // Rien à faire\n} else {\n    msg.qr_code = payload;\n    msg.action = \"Suppression produit\"; // Change selon le cas\n\n    // Sortie 1 → insertion SQL\n    let insertMsg = {\n        topic: \"INSERT INTO historique_actions_scan (code_produit, action) VALUES (?, ?)\",\n        payload: [msg.qr_code, msg.action]\n    };\n\n    // Sortie 2 → rafraîchissement tableau (juste un déclencheur)\n    let refreshMsg = { payload: \"refresh\" };\n\n    return [insertMsg, refreshMsg];\n}",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 1960,
+        "wires": [
+            [
+                "44f70968609827dc"
+            ],
+            [
+                "310368edebb37353"
+            ]
+        ]
+    },
+    {
+        "id": "cf7d411be05daa55",
+        "type": "link in",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "link in 4",
+        "links": [
+            "d858eee8e15f7034"
+        ],
+        "x": 245,
+        "y": 1940,
+        "wires": [
+            [
+                "d6b04d390eb114b4"
+            ]
+        ]
+    },
+    {
+        "id": "3b3ea756ddef6ae2",
+        "type": "link out",
+        "z": "e2cf55f4a7813949",
+        "name": "tracabilité Produit terminé",
+        "mode": "link",
+        "links": [
+            "53b15a9a6cc42838"
+        ],
+        "x": 547.2666625976562,
+        "y": 634.13330078125,
+        "wires": []
+    },
+    {
+        "id": "d858eee8e15f7034",
+        "type": "link out",
+        "z": "e2cf55f4a7813949",
+        "name": "tracabilité Suppression produit",
+        "mode": "link",
+        "links": [
+            "cf7d411be05daa55"
+        ],
+        "x": 675,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "a57eafd60dfd7be9",
+        "type": "mysql",
+        "z": "e2cf55f4a7813949",
+        "g": "a0f94799b8c2abe3",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Base Textrack",
+        "x": 1520,
+        "y": 1800,
+        "wires": [
+            [
+                "4fe1ead8d494905a"
+            ]
+        ]
+    },
+    {
+        "id": "3bfbe2667d8b4d8a",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "g": "a0f94799b8c2abe3",
+        "name": "vider le tableau ",
+        "func": "if (msg.payload === \"refresh\") {\n    msg.payload = []; // vider le tableau\n    return msg;\n} else {\n    return null; // sinon ne rien faire\n}\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1040,
+        "y": 1800,
+        "wires": [
+            [
+                "1e02acb9e1974fde",
+                "dd2d93f270b6af1b"
+            ]
+        ]
+    },
+    {
+        "id": "1e02acb9e1974fde",
+        "type": "link out",
+        "z": "e2cf55f4a7813949",
+        "g": "a0f94799b8c2abe3",
+        "name": "vider link out",
+        "mode": "link",
+        "links": [
+            "beddb235ab3e4205"
+        ],
+        "x": 1215,
+        "y": 1760,
+        "wires": []
+    },
+    {
+        "id": "beddb235ab3e4205",
+        "type": "link in",
+        "z": "e2cf55f4a7813949",
+        "g": "a0f94799b8c2abe3",
+        "name": "vider link in",
+        "links": [
+            "1e02acb9e1974fde"
+        ],
+        "x": 1605,
+        "y": 1760,
+        "wires": [
+            [
+                "4fe1ead8d494905a"
+            ]
+        ]
+    },
+    {
+        "id": "dd2d93f270b6af1b",
+        "type": "function",
+        "z": "e2cf55f4a7813949",
+        "g": "a0f94799b8c2abe3",
+        "name": "inject tableau tracabilité",
+        "func": "msg.topic = `SELECT id, code_produit, action, \nDATE_FORMAT(date_action, '%d/%m/%Y %H:%i:%s') AS date_action\nFROM historique_actions_scan ORDER BY id DESC`;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1290,
+        "y": 1800,
+        "wires": [
+            [
+                "a57eafd60dfd7be9"
+            ]
+        ]
+    },
+    {
+        "id": "4fe1ead8d494905a",
+        "type": "ui-table",
+        "z": "e2cf55f4a7813949",
+        "g": "a0f94799b8c2abe3",
+        "group": "bea617bb1728c969",
+        "name": "",
+        "label": "",
+        "order": 2,
+        "width": "12",
+        "height": 9,
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "selectionType": "none",
+        "columns": [],
+        "mobileBreakpoint": "lg",
+        "mobileBreakpointType": "defaults",
+        "action": "append",
+        "x": 1730,
+        "y": 1800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "310368edebb37353",
+        "type": "link out",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "actualiser tableau de tracabilité",
+        "mode": "link",
+        "links": [
+            "889889d73311ee51"
+        ],
+        "x": 795,
+        "y": 1680,
+        "wires": []
+    },
+    {
+        "id": "889889d73311ee51",
+        "type": "link in",
+        "z": "e2cf55f4a7813949",
+        "g": "39359bd82f449622",
+        "name": "link in 5",
+        "links": [
+            "310368edebb37353"
+        ],
+        "x": 855,
+        "y": 1760,
+        "wires": [
+            [
+                "3bfbe2667d8b4d8a"
+            ]
+        ]
+    },
+    {
+        "id": "4450b88a15539506",
+        "type": "http in",
+        "z": "9d74e83b57f24115",
+        "name": "Réception /capteurs",
+        "url": "/capteurs",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 250,
+        "y": 460,
+        "wires": [
+            [
+                "5020e56a13ce14d9",
+                "34502bf6cb5283bb"
+            ]
+        ]
+    },
+    {
+        "id": "5020e56a13ce14d9",
+        "type": "json",
+        "z": "9d74e83b57f24115",
+        "name": "Parser JSON",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 490,
+        "y": 460,
+        "wires": [
+            [
+                "dc182a9453b37372",
+                "af5f378f6bf21e43",
+                "c726444556e49678"
+            ]
+        ]
+    },
+    {
+        "id": "94028c99de42ee26",
+        "type": "ui-text",
+        "z": "9d74e83b57f24115",
+        "group": "",
+        "order": 2,
+        "width": "",
+        "height": "",
+        "name": "Affichage LDR",
+        "label": "LDR",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1340,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "c0b94cf5fae4a9ca",
+        "type": "ui-text",
+        "z": "9d74e83b57f24115",
+        "group": "",
+        "order": 1,
+        "width": "",
+        "height": "",
+        "name": "Affichage RFID",
+        "label": "RFID",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1340,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "dc182a9453b37372",
+        "type": "http response",
+        "z": "9d74e83b57f24115",
+        "name": "Répondre HTTP 200",
+        "statusCode": "200",
+        "headers": {},
+        "x": 820,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "af5f378f6bf21e43",
+        "type": "function",
+        "z": "9d74e83b57f24115",
+        "name": "function 4",
+        "func": "// Étape 1 : convertir la chaîne JSON en objet JavaScript\nlet data = JSON.parse(msg.payload);  // exemple: '{\"ldr\":483,\"rfid\":\"a3e7d2d\",\"temp\":24.5,\"hum\":55.2}'\n\n// Étape 2 : Créer un message par capteur si la valeur existe\nlet ldrMsg = data.ldr !== undefined ? { payload: data.ldr } : null;\nlet rfidMsg = data.rfid !== undefined ? { payload: data.rfid } : null;\nlet tempMsg = data.temp !== undefined ? { payload: data.temp } : null;\nlet humMsg = data.hum !== undefined ? { payload: data.hum } : null;\n\n// Étape 3 : Retourner les 4 messages dans l’ordre des sorties\nreturn [ldrMsg, rfidMsg, tempMsg, humMsg];\n",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 360,
+        "wires": [
+            [
+                "be7f40cb53d56c6a"
+            ],
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "cb38630b5e03d322",
+        "type": "ui-text",
+        "z": "9d74e83b57f24115",
+        "group": "",
+        "order": 4,
+        "width": "",
+        "height": "",
+        "name": "Affichage Temp",
+        "label": "Temp",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1340,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "c726444556e49678",
+        "type": "debug",
+        "z": "9d74e83b57f24115",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 700,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "be7f40cb53d56c6a",
+        "type": "debug",
+        "z": "9d74e83b57f24115",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 980,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "34502bf6cb5283bb",
+        "type": "debug",
+        "z": "9d74e83b57f24115",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "6ec30b9c3d60b0d3",
+        "type": "ui-text",
+        "z": "9d74e83b57f24115",
+        "group": "",
+        "order": 3,
+        "width": "",
+        "height": "",
+        "name": "Affichage hum",
+        "label": "hum",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wrapText": false,
+        "className": "",
+        "x": 1340,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "1629da0f32bcf96d",
+        "type": "function",
+        "z": "9d74e83b57f24115",
+        "name": "Séparer les capteurs",
+        "func": "// Convertir la chaîne JSON en objet JS\nlet data;\ntry {\n    data = (typeof msg.payload === 'string') ? JSON.parse(msg.payload) : msg.payload;\n} catch (err) {\n    node.error(\"Erreur de parsing JSON : \" + err.message);\n    return [null, null, null, null];\n}\n\n// Créer les messages par capteur\nlet ldrMsg = data.ldr !== undefined ? { payload: data.ldr } : null;\nlet rfidMsg = data.rfid !== undefined ? { payload: data.rfid } : null;\nlet tempMsg = data.temp !== undefined ? { payload: data.temp } : null;\nlet humMsg = data.hum !== undefined ? { payload: data.hum } : null;\n\n// Retourner les messages dans l'ordre des sorties\nreturn [ldrMsg, rfidMsg, tempMsg, humMsg];",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 820,
+        "y": 1180,
+        "wires": [
+            [
+                "7ea4f36b7380a7ca",
+                "94028c99de42ee26"
+            ],
+            [
+                "eef518a2faf70090",
+                "c0b94cf5fae4a9ca"
+            ],
+            [
+                "42689ecb190c0dc1",
+                "cb38630b5e03d322"
+            ],
+            [
+                "c2cb259f966b7998",
+                "6ec30b9c3d60b0d3"
+            ]
+        ]
+    },
+    {
+        "id": "7ea4f36b7380a7ca",
+        "type": "debug",
+        "z": "9d74e83b57f24115",
+        "name": "LDR",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1270,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "eef518a2faf70090",
+        "type": "debug",
+        "z": "9d74e83b57f24115",
+        "name": "RFID",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1390,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "42689ecb190c0dc1",
+        "type": "debug",
+        "z": "9d74e83b57f24115",
+        "name": "Température",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1390,
+        "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "c2cb259f966b7998",
+        "type": "debug",
+        "z": "9d74e83b57f24115",
+        "name": "Humidité",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1400,
+        "y": 1300,
+        "wires": []
+    },
+    {
+        "id": "e5310aa7d80bde8c",
+        "type": "function",
+        "z": "9d74e83b57f24115",
+        "name": "function 5",
+        "func": "function getRandomInt(min, max) {\n    return Math.floor(Math.random() * (max - min + 1)) + min;\n}\n\nfunction getRandomRFID(length) {\n    const chars = 'abcdef0123456789';\n    let code = '';\n    for (let i = 0; i < length; i++) {\n        code += chars.charAt(Math.floor(Math.random() * chars.length));\n    }\n    return code;\n}\n\n// Valeurs simulées\nlet ldr = getRandomInt(100, 900);\nlet temp = (Math.random() * (35 - 20) + 20).toFixed(1);  // entre 20.0 et 35.0\nlet hum = (Math.random() * (80 - 30) + 30).toFixed(1);   // entre 30.0 et 80.0\nlet rfid = getRandomRFID(8);\n\nmsg.payload = {\n    ldr: ldr,\n    rfid: rfid,\n    temp: parseFloat(temp),\n    hum: parseFloat(hum)\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 1260,
+        "wires": [
+            [
+                "1629da0f32bcf96d"
+            ]
+        ]
+    },
+    {
+        "id": "8f7007f4bd508eb6",
+        "type": "inject",
+        "z": "9d74e83b57f24115",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 240,
+        "y": 1060,
+        "wires": [
+            [
+                "e5310aa7d80bde8c"
+            ]
+        ]
+    },
+    {
+        "id": "21b1a667ed2ea5c8",
+        "type": "function",
+        "z": "b2be6325a0562246",
+        "name": "Construire requête OpenRouter",
+        "func": "const apiKey = env.get(\"OPENROUTER_API_KEY\") || \"\";\nmsg.headers = {\n    \"Authorization\": \"Bearer \" + apiKey,\n    \"HTTP-Referer\": \"https://ta-app.com\",\n    \"Content-Type\": \"application/json\"\n};\n\nmsg.payload = JSON.stringify({\n    model: \"openai/gpt-3.5-turbo\",\n    messages: [\n        {\n            role: \"user\",\n            content: msg.payload\n        }\n    ]\n});\n\nmsg.method = \"POST\";\nmsg.url = \"https://openrouter.ai/api/v1/chat/completions\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 300,
+        "wires": [
+            [
+                "cde7c07e8ada8ba4"
+            ]
+        ]
+    },
+    {
+        "id": "cde7c07e8ada8ba4",
+        "type": "http request",
+        "z": "b2be6325a0562246",
+        "name": "Requête vers OpenRouter",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 760,
+        "y": 300,
+        "wires": [
+            [
+                "7ef371a7a5c20176"
+            ]
+        ]
+    },
+    {
+        "id": "7ef371a7a5c20176",
+        "type": "function",
+        "z": "b2be6325a0562246",
+        "name": "Afficher réponse",
+        "func": "msg.payload = msg.payload.choices[0].message.content;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 990,
+        "y": 300,
+        "wires": [
+            [
+                "4ea93e9ae5badf1b"
+            ]
+        ]
+    },
+    {
+        "id": "cadc9b7b230818c5",
+        "type": "ui-text-input",
+        "z": "b2be6325a0562246",
+        "group": "c351b129620b2923",
+        "name": "",
+        "label": "Poser votre question",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "<h1 style=\"font-size:10vw\">Hello World</h1>",
+        "clearable": true,
+        "sendOnClear": true,
+        "icon": "mdi-chat",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 130,
+        "y": 200,
+        "wires": [
+            [
+                "21b1a667ed2ea5c8"
+            ]
+        ]
+    },
+    {
+        "id": "4ea93e9ae5badf1b",
+        "type": "ui-text",
+        "z": "b2be6325a0562246",
+        "group": "c351b129620b2923",
+        "order": 2,
+        "width": "0",
+        "height": "0",
+        "name": "",
+        "label": "Reponse :",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "Arial Black,Arial Black,Gadget,sans-serif",
+        "fontSize": "23",
+        "color": "#076600",
+        "wrapText": true,
+        "className": "",
+        "x": 1300,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "mysql_temps",
+        "type": "mysql",
+        "z": "545752fce67d39ba",
+        "g": "ff9ca4a74442b3c3",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Base Textrack",
+        "x": 980,
+        "y": 280,
+        "wires": [
+            [
+                "8c07ca020682f13a"
+            ]
+        ]
+    },
+    {
+        "id": "8c07ca020682f13a",
+        "type": "ui-table",
+        "z": "545752fce67d39ba",
+        "g": "ff9ca4a74442b3c3",
+        "group": "5465f1245cc5e1cf",
+        "name": "",
+        "label": "",
+        "order": 1,
+        "width": "12",
+        "height": "4",
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "selectionType": "none",
+        "columns": [],
+        "mobileBreakpoint": "lg",
+        "mobileBreakpointType": "defaults",
+        "action": "append",
+        "x": 1190,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "function_temps",
+        "type": "function",
+        "z": "545752fce67d39ba",
+        "g": "ff9ca4a74442b3c3",
+        "name": "vider le tableau ",
+        "func": "msg.payload = [];\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 280,
+        "wires": [
+            [
+                "c835145338af18f7",
+                "ad8c22c2ef57dde6"
+            ]
+        ]
+    },
+    {
+        "id": "inject_temps",
+        "type": "inject",
+        "z": "545752fce67d39ba",
+        "name": "Rafraîchir tableau",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "",
+        "x": 230,
+        "y": 280,
+        "wires": [
+            [
+                "function_temps",
+                "function_sql"
+            ]
+        ]
+    },
+    {
+        "id": "c835145338af18f7",
+        "type": "link out",
+        "z": "545752fce67d39ba",
+        "g": "ff9ca4a74442b3c3",
+        "name": "vider link out",
+        "mode": "link",
+        "links": [
+            "f165fb0b4aed2bed"
+        ],
+        "x": 675,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "f165fb0b4aed2bed",
+        "type": "link in",
+        "z": "545752fce67d39ba",
+        "g": "ff9ca4a74442b3c3",
+        "name": "vider link in",
+        "links": [
+            "c835145338af18f7"
+        ],
+        "x": 1065,
+        "y": 220,
+        "wires": [
+            [
+                "8c07ca020682f13a"
+            ]
+        ]
+    },
+    {
+        "id": "ad8c22c2ef57dde6",
+        "type": "function",
+        "z": "545752fce67d39ba",
+        "g": "ff9ca4a74442b3c3",
+        "name": "inject tableau suivie de temps",
+        "func": "msg.topic = `\nSELECT \n    utilisateur, \n    code_rfid, \n    duree_session, \n    DATE_FORMAT(jour, '%d/%m/%Y') AS jour,\n    SEC_TO_TIME(SUM(TIME_TO_SEC(duree_session)) OVER (PARTITION BY utilisateur, jour)) AS total_jour,\n    SEC_TO_TIME(SUM(TIME_TO_SEC(duree_session)) OVER (PARTITION BY utilisateur, YEAR(jour), MONTH(jour))) AS total_mois\nFROM temps_travail\nORDER BY jour DESC\nLIMIT 50;\n`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 280,
+        "wires": [
+            [
+                "mysql_temps"
+            ]
+        ]
+    },
+    {
+        "id": "function_sql",
+        "type": "function",
+        "z": "545752fce67d39ba",
+        "g": "0ddda117fd831794",
+        "name": "SQL total utilisateur",
+        "func": "msg.topic = `\nSELECT utilisateur, SEC_TO_TIME(SUM(TIME_TO_SEC(duree_session))) AS total_semaine\nFROM temps_travail\nGROUP BY utilisateur\nLIMIT 50;\n`;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 520,
+        "wires": [
+            [
+                "mysql_request"
+            ]
+        ]
+    },
+    {
+        "id": "mysql_request",
+        "type": "mysql",
+        "z": "545752fce67d39ba",
+        "g": "0ddda117fd831794",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Base Textrack",
+        "x": 780,
+        "y": 520,
+        "wires": [
+            [
+                "function_convert"
+            ]
+        ]
+    },
+    {
+        "id": "function_convert",
+        "type": "function",
+        "z": "545752fce67d39ba",
+        "g": "0ddda117fd831794",
+        "name": "Convertir pour graphique",
+        "func": "msg.payload = msg.payload.map(row => {\n    let heures = 0;\n    if (typeof row.total_semaine === 'string') {\n        const [h, m, s] = row.total_semaine.split(':').map(Number);\n        heures = h + m / 60 + s / 3600;\n    }\n    return { name: row.utilisateur, height: parseFloat(heures.toFixed(2)) };\n});\ndelete msg.topic;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 520,
+        "wires": [
+            [
+                "ui_chart_users"
+            ]
+        ]
+    },
+    {
+        "id": "ui_chart_users",
+        "type": "ui-chart",
+        "z": "545752fce67d39ba",
+        "g": "0ddda117fd831794",
+        "group": "a73ec5b4af4a0707",
+        "name": "Heures par utilisateur",
+        "label": "Heures de travail par utilisateur",
+        "order": 2,
+        "chartType": "bar",
+        "category": "Characters",
+        "categoryType": "str",
+        "xAxisLabel": "Utilisateurs",
+        "xAxisProperty": "name",
+        "xAxisPropertyType": "property",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Heures",
+        "yAxisProperty": "height",
+        "yAxisPropertyType": "property",
+        "ymin": "",
+        "ymax": "",
+        "bins": "",
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#1f77b4",
+            "#1eff00",
+            "#ff0000",
+            "#4400ff",
+            "#bb00ff",
+            "#ffbb00",
+            "#5c5c5c",
+            "#703c00",
+            "#824dff"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 10,
+        "height": 6,
+        "className": "",
+        "interpolation": "linear",
+        "x": 1360,
+        "y": 520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e1ee6bb8feee631c",
+        "type": "ui-button",
+        "z": "545752fce67d39ba",
+        "group": "5465f1245cc5e1cf",
+        "name": "",
+        "label": "Export vers Excel",
+        "order": 3,
+        "width": 4,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "download",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 150,
+        "y": 680,
+        "wires": [
+            [
+                "prepare_query",
+                "247519ea8041685d"
+            ]
+        ]
+    },
+    {
+        "id": "prepare_query",
+        "type": "function",
+        "z": "545752fce67d39ba",
+        "name": "Requête SQL",
+        "func": "msg.topic = \"SELECT * FROM temps_travail;\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 530,
+        "y": 780,
+        "wires": [
+            [
+                "mysql_query"
+            ]
+        ]
+    },
+    {
+        "id": "mysql_query",
+        "type": "mysql",
+        "z": "545752fce67d39ba",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Base Textrack",
+        "x": 730,
+        "y": 780,
+        "wires": [
+            [
+                "format_data"
+            ]
+        ]
+    },
+    {
+        "id": "format_data",
+        "type": "function",
+        "z": "545752fce67d39ba",
+        "name": "Formater colonnes",
+        "func": "msg.payload = msg.payload.map(item => {\n    return {\n        id_session: item.id_session,\n        utilisateur: item.utilisateur,\n        code_rfid: item.code_rfid,\n        debut_session: formatDateTime(item.debut_session),\n        fin_session: formatDateTime(item.fin_session),\n        duree_session: `\"${item.duree_session}\"`,  // 👈 forcer le texte ici\n        jour: new Date(item.jour).toLocaleDateString(\"fr-FR\"),\n        annee: item.annee,\n        mois: item.mois\n    };\n});\nreturn msg;\n\nfunction formatDateTime(dateString) {\n    const d = new Date(dateString);\n    const pad = n => n.toString().padStart(2, '0');\n    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;\n}\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 780,
+        "wires": [
+            [
+                "csv_convert"
+            ]
+        ]
+    },
+    {
+        "id": "csv_convert",
+        "type": "csv",
+        "z": "545752fce67d39ba",
+        "name": "Convertir en CSV",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "all",
+        "multi": "one",
+        "ret": "\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 1160,
+        "y": 780,
+        "wires": [
+            [
+                "define_path"
+            ]
+        ]
+    },
+    {
+        "id": "define_path",
+        "type": "function",
+        "z": "545752fce67d39ba",
+        "name": "Définir chemin",
+        "func": "msg.path = \"./exports/temps_travail.csv\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1370,
+        "y": 780,
+        "wires": [
+            [
+                "write_file"
+            ]
+        ]
+    },
+    {
+        "id": "write_file",
+        "type": "file",
+        "z": "545752fce67d39ba",
+        "name": "Écrire fichier CSV",
+        "filename": "msg.path",
+        "filenameType": "msg",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "true",
+        "encoding": "utf8",
+        "x": 1580,
+        "y": 780,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "247519ea8041685d",
+        "type": "debug",
+        "z": "545752fce67d39ba",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "prepare_sql",
+        "type": "function",
+        "z": "login_tab",
+        "name": "Préparer Requête SQL",
+        "func": "const email = msg.payload.email;\nconst mdp = msg.payload.mot_de_passe;\n\nmsg.email_input = email;\nmsg.password_input = mdp;\n\nmsg.topic = `SELECT * FROM utilisateurs WHERE email = '${email}' LIMIT 1`;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 120,
+        "wires": [
+            [
+                "query_mysql"
+            ]
+        ]
+    },
+    {
+        "id": "query_mysql",
+        "type": "mysql",
+        "z": "login_tab",
+        "mydb": "0020cc8e51e80d0b",
+        "name": "Connexion MySQL",
+        "x": 670,
+        "y": 120,
+        "wires": [
+            [
+                "verif_login"
+            ]
+        ]
+    },
+    {
+        "id": "verif_login",
+        "type": "function",
+        "z": "login_tab",
+        "name": "Vérifier Utilisateur",
+        "func": "const user = msg.payload[0];\n\nif (!user) {\n  msg.payload = \"❌ Email incorrect\";\n  return [null, msg]; // vers notif_erreur\n}\n\nif (user.mot_de_passe === msg.password_input) {\n  flow.set(\"utilisateur_actuel\", user);\n  msg.payload = user;\n  return [msg, null]; // vers notif_success\n} else {\n  msg.payload = \"❌ Mot de passe incorrect\";\n  return [null, msg]; // vers notif_erreur\n}\n",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 120,
+        "wires": [
+            [
+                "d9ee91d238b1a487",
+                "switch_role",
+                "f91d831832d375f0"
+            ],
+            [
+                "notif_erreur"
+            ]
+        ]
+    },
+    {
+        "id": "switch_role",
+        "type": "switch",
+        "z": "login_tab",
+        "name": "Rediriger par rôle",
+        "property": "payload.role",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "administrateur",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "utilisateur",
+                "vt": "str"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 1170,
+        "y": 60,
+        "wires": [
+            [
+                "admin_access"
+            ],
+            [
+                "user_access"
+            ],
+            [
+                "login_error"
+            ]
+        ]
+    },
+    {
+        "id": "admin_access",
+        "type": "function",
+        "z": "login_tab",
+        "name": "Afficher tous les onglets",
+        "func": "msg.payload = {\n  pages: {\n    show: [\n      \"Accueil\",\n      \"assistant IA\",\n      \"Gestion de stock\",\n      \"Temps de travail\",\n      \"Consommation d’énergie\",\n      \"Connexion\"\n    ]\n  },\n  page: \"Temps de travail\"\n};\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1430,
+        "y": 40,
+        "wires": [
+            [
+                "ui_control",
+                "6dba08fc7f7a6069"
+            ]
+        ]
+    },
+    {
+        "id": "user_access",
+        "type": "function",
+        "z": "login_tab",
+        "name": "Afficher onglets limités",
+        "func": "msg.payload = {\n  pages: {\n    show: [\"Accueil\", \"assistant IA\", \"Gestion de stock\"],\n    hide: [\"Temps de travail\", \"Consommation d’énergie\"]\n  },\n  page: \"Accueil\"\n};\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1420,
+        "y": 80,
+        "wires": [
+            [
+                "ui_control",
+                "0f90bc745a3c08dd"
+            ]
+        ]
+    },
+    {
+        "id": "login_error",
+        "type": "debug",
+        "z": "login_tab",
+        "name": "Erreur ou autre rôle",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 1390,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "ui_control",
+        "type": "ui-control",
+        "z": "login_tab",
+        "name": "",
+        "ui": "955d5c99dc312b20",
+        "events": "all",
+        "x": 1630,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d9ee91d238b1a487",
+        "type": "debug",
+        "z": "login_tab",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "308ec10ba6c64f87",
+        "type": "ui-control",
+        "z": "login_tab",
+        "name": "",
+        "ui": "955d5c99dc312b20",
+        "events": "all",
+        "x": 280,
+        "y": 220,
+        "wires": [
+            [
+                "ui_template_connexion"
+            ]
+        ]
+    },
+    {
+        "id": "1693e1ea4664867f",
+        "type": "function",
+        "z": "login_tab",
+        "name": "Afficher onglets limités",
+        "func": "msg.payload = {\n  pages: {\n    show: ['Connexion'],\n    hide: ['Temps de travail', 'Consommation d’énergie','Accueil', 'assistant IA', 'Gestion de stock']\n  }\n};\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 340,
+        "wires": [
+            [
+                "308ec10ba6c64f87"
+            ]
+        ]
+    },
+    {
+        "id": "93f1a8f06a8c7e51",
+        "type": "inject",
+        "z": "login_tab",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 310,
+        "y": 500,
+        "wires": [
+            [
+                "1693e1ea4664867f"
+            ]
+        ]
+    },
+    {
+        "id": "f91d831832d375f0",
+        "type": "function",
+        "z": "login_tab",
+        "name": "Notification de succès",
+        "func": "if (typeof msg.payload === 'object') {\n    const nom = msg.payload.nom || \"Utilisateur\";\n    const role = msg.payload.role;\n    msg.payload = `✅ Bienvenue ${nom} - Rôle : ${role}`;\n    return msg;\n} else {\n    return null;\n}",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1080,
+        "y": 580,
+        "wires": [
+            [
+                "7d0fce78b5630d56"
+            ]
+        ]
+    },
+    {
+        "id": "7d0fce78b5630d56",
+        "type": "ui-notification",
+        "z": "login_tab",
+        "ui": "955d5c99dc312b20",
+        "position": "center center",
+        "colorDefault": false,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": false,
+        "outputs": 1,
+        "allowDismiss": false,
+        "dismissText": "",
+        "allowConfirm": false,
+        "confirmText": "",
+        "raw": false,
+        "className": "",
+        "name": "Afficher notification",
+        "x": 1340,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "notif_erreur",
+        "type": "ui-notification",
+        "z": "login_tab",
+        "ui": "955d5c99dc312b20",
+        "position": "center center",
+        "colorDefault": false,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": false,
+        "outputs": 1,
+        "allowDismiss": false,
+        "dismissText": "",
+        "allowConfirm": false,
+        "confirmText": "",
+        "raw": false,
+        "className": "",
+        "name": "Notification d'erreur",
+        "x": 1390,
+        "y": 480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6dba08fc7f7a6069",
+        "type": "debug",
+        "z": "login_tab",
+        "name": "debug 6",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1610,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "0f90bc745a3c08dd",
+        "type": "debug",
+        "z": "login_tab",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1570,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "ui_template_connexion",
+        "type": "ui-template",
+        "z": "login_tab",
+        "group": "646273109c342b7b",
+        "page": "",
+        "ui": "",
+        "name": "Template Connexion",
+        "order": 1,
+        "width": 12,
+        "height": 13,
+        "format": "<template>\n  <div class=\"container\">\n    <div class=\"login-box\">\n      <div class=\"welcome-section\">\n        <h2>Bon retour !</h2>\n        <p>Connectez-vous à votre compte existant</p>\n      </div>\n      <div class=\"form-section\">\n        <h3>Connexion</h3>\n        <v-text-field\n          v-model=\"email\"\n          label=\"Adresse email\"\n          outlined\n          dense\n          class=\"input\"\n        ></v-text-field>\n        <v-text-field\n          v-model=\"password\"\n          label=\"Mot de passe\"\n          outlined\n          dense\n          type=\"password\"\n          class=\"input\"\n        ></v-text-field>\n        <v-btn color=\"primary\" @click=\"submit\" block class=\"btn-login\">Se connecter</v-btn>\n        <v-btn color=\"secondary\" @click=\"logout\" block class=\"btn-logout\">Déconnexion</v-btn>\n      </div>\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return {\n      email: '',\n      password: ''\n    };\n  },\n  methods: {\n    submit() {\n      const now = new Date().toLocaleString();\n      this.send({\n        payload: {\n          type: \"login\",\n          email: this.email,\n          mot_de_passe: this.password,\n          date_login: now\n        }\n      });\n    },\n    logout() {\n      this.send({\n        payload: {\n          type: \"logout\"\n        }\n      });\n    }\n  }\n};\n</script>\n\n<style>\n.container {\ndisplay: flex;\njustify-content: center;\nalign-items: center;\nheight: 100%;\nbackground: linear-gradient(135deg, #3655b0 0%, #ae9b4c45 100%) !important;\n}\n\n.login-box {\n  display: flex;\n  background: #fff; /* ❗️ Fond blanc opaque */\n  border-radius: 16px;\n  overflow: hidden;\n  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);\n  max-width: 1100px; /* ❗️ Agrandir la carte */\n  width: 90%;\n  height: 480px; /* ❗️ Augmenter la hauteur */\n}\n\n.welcome-section {\nflex: 1;\nbackground: linear-gradient(135deg, #f1c40f 0%, #4169e1 100%)!important;\ncolor: white;\npadding: 2rem;\ndisplay: flex;\nflex-direction: column;\njustify-content: center;\nborder-top-left-radius: 16px;\nborder-bottom-left-radius: 16px;\n}\n\n.welcome-section h2 {\n  font-size: 2.2rem;\n  margin-bottom: 0.5rem;\n}\n\n.welcome-section p {\n  font-size: 1rem;\n}\n\n.form-section {\n  flex: 1;\n  padding: 2rem;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  background: #fff;\n  border-radius: 0 16px 16px 0;\n}\n\n.form-section h3 {\n  text-align: center;\n  margin-bottom: 1.5rem;\n}\n\n.input {\n  margin-bottom: 1rem;\n}\n\n.btn-login {\nbackground-color: #f1c40f !important;\ncolor: #1a1a1a !important;\nfont-weight: 600;\nfont-size: 16px;\nborder: none;\nborder-radius: 8px;\npadding: 12px 0;\nmargin-bottom: 12px;\nbox-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\ntransition: background 0.3s ease;\n}\n\n.btn-login:hover {\nbackground-color: #d4ac0d;\n}\n\n.btn-logout {\nbackground-color: #3655b0 !important;\ncolor: #ffffff !important;\nfont-weight: 600;\nfont-size: 16px;\nborder: none;\nborder-radius: 8px;\npadding: 12px 0;\nbox-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\ntransition: background 0.3s ease;\n}\n\n.btn-logout:hover {\nbackground-color: #2a4690;\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 560,
+        "y": 200,
+        "wires": [
+            [
+                "47848ab5197f1eac"
+            ]
+        ]
+    },
+    {
+        "id": "47848ab5197f1eac",
+        "type": "switch",
+        "z": "login_tab",
+        "name": "",
+        "property": "payload.type",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "logout",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "login",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 860,
+        "y": 220,
+        "wires": [
+            [
+                "1693e1ea4664867f"
+            ],
+            [
+                "prepare_sql"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,4 @@
+flask>=3.0,<4
+mysql-connector-python>=8.4,<10
+opencv-python>=4.9,<5
+numpy>=1.26,<3

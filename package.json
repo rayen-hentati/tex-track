@@ -1,0 +1,17 @@
+{
+  "name": "tex-track",
+  "version": "1.0.0",
+  "description": "Industry 4.0 Smart Textile Supervision & Traceability Platform — Node-RED flows, ESP32 MQTT/HTTP telemetry, OpenCV QR/Barcode vision, Flask REST API & MySQL",
+  "private": false,
+  "license": "MIT",
+  "author": "Rayen El Hentati",
+  "scripts": {
+    "test": "pytest -q"
+  },
+  "node-red": {
+    "settings": {
+      "flowFile": "flows.json",
+      "credentialsFile": "flows_cred.json"
+    }
+  }
+}

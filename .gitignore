@@ -1,0 +1,21 @@
+# Node-RED & credentials
+flows_cred.json
+.config*.json
+.flows*.json.backup
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+firmware/**/config.h
+
+# Runtime exports & local databases
+exports/*.csv
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/

@@ -1,0 +1,14 @@
+{
+    "2f5418a2ccfe4f3e": {
+        "user": "YOUR_MYSQL_USER",
+        "password": "YOUR_MYSQL_PASSWORD"
+    },
+    "0020cc8e51e80d0b": {
+        "user": "YOUR_MYSQL_USER",
+        "password": "YOUR_MYSQL_PASSWORD"
+    },
+    "2680f506fb960fe9": {
+        "key": "YOUR_NOTIFICATION_API_KEY",
+        "phonenumber": "YOUR_PHONE_NUMBER"
+    }
+}
